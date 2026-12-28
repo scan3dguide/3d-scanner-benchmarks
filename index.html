@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3D Scanner Optical Benchmark &amp; Compatibility Matrix</title>
+  <meta name="description" content="Open reference table comparing consumer 3D scanner light sources, reported accuracy, object size ranges, and PC hardware requirements." />
+  <style>
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; max-width: 960px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #0f172a; background: #f8fafc; }
+    h1 { font-size: 1.9rem; margin-bottom: 0.4rem; }
+    h2 { font-size: 1.3rem; margin-top: 2rem; border-bottom: 1px solid #cbd5e1; padding-bottom: 0.3rem; }
+    p.lead { color: #334155; font-size: 1.05rem; margin-top: 0; }
+    table { width: 100%; border-collapse: collapse; margin: 1.2rem 0; background: #fff; border: 1px solid #cbd5e1; }
+    th, td { padding: 10px 12px; border: 1px solid #e2e8f0; text-align: left; font-size: 0.94rem; }
+    th { background: #0f172a; color: #fff; font-weight: 600; }
+    tr:nth-child(even) { background: #f1f5f9; }
+    a { color: #0f766e; font-weight: 600; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    ul { padding-left: 1.3rem; }
+    .box { background: #ffffff; border-left: 4px solid #0f766e; padding: 14px 18px; margin: 1.2rem 0; border-radius: 4px; border-top: 1px solid #e2e8f0; border-right: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0; }
+    footer { margin-top: 2.5rem; font-size: 0.88rem; color: #475569; border-top: 1px solid #cbd5e1; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <h1>3D Scanner Optical Benchmark &amp; Compatibility Matrix</h1>
+  <p class="lead">An open reference dataset comparing consumer blue-laser, blue structured-light, and infrared (NIR) 3D scanners by surface behavior, object size range, and workflow requirements. Maintained alongside <a href="https://scan3dguide.com/">Scan3D Guide</a>.</p>
+
+  <h2>Core Comparison Table (Popular Under-$1,000 &amp; Prosumer Models)</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Model</th>
+        <th>Light Source</th>
+        <th>Manufacturer Accuracy</th>
+        <th>Typical Object Size</th>
+        <th>Best Surface Use Case</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Creality CR-Scan Otter</td>
+        <td>4-Lens Infrared (NIR)</td>
+        <td>Up to 0.02 mm</td>
+        <td>10 mm – 2,000 mm</td>
+        <td>All-round matte parts, faces, trim, mixed small-to-medium objects</td>
+      </tr>
+      <tr>
+        <td>Revopoint MetroX</td>
+        <td>Blue Cross-Laser + Structured Light</td>
+        <td>Up to 0.03 mm (Volumetric)</td>
+        <td>10 mm – 1,000 mm</td>
+        <td>Dark plastics, machined metal, sharp CAD edges, mechanical parts</td>
+      </tr>
+      <tr>
+        <td>Creality CR-Scan Raptor</td>
+        <td>Hybrid Blue Laser + NIR</td>
+        <td>Up to 0.02 mm</td>
+        <td>5 mm – 2,000 mm</td>
+        <td>Automotive panels, shiny metal, bracket reverse engineering</td>
+      </tr>
+      <tr>
+        <td>Revopoint MINI 2</td>
+        <td>Blue Structured Light</td>
+        <td>Up to 0.02 mm</td>
+        <td>10 mm – 500 mm</td>
+        <td>Miniatures, jewelry, small coins, precision desktop scans</td>
+      </tr>
+      <tr>
+        <td>Revopoint RANGE 2</td>
+        <td>Infrared (NIR)</td>
+        <td>Up to 0.1 mm</td>
+        <td>300 mm – 4,000 mm</td>
+        <td>Large automotive interiors, furniture, human body scans</td>
+      </tr>
+      <tr>
+        <td>Shining 3D Einstar</td>
+        <td>Infrared VCSEL</td>
+        <td>Up to 0.1 mm</td>
+        <td>150 mm – 3,000 mm</td>
+        <td>Medium-to-large organic shapes with stable outdoor/indoor tracking</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>Practical Selection Notes</h2>
+  <div class="box">
+    <ul>
+      <li><strong>Glossy &amp; dark surfaces:</strong> Blue-laser systems capture reflective or black parts with significantly less prep work than infrared structured light, though reflective 6 mm marker dots are typically needed for tracking.</li>
+      <li><strong>Markerless speed:</strong> Infrared (NIR) scanners excel at fast, eye-safe, markerless scanning of organic shapes, interiors, and matte props.</li>
+      <li><strong>Hidden ownership costs:</strong> Sublimating scanning spray (such as AESUB Orange or Blue) and adhesive marker dots are recurring consumables. Always factor them into your total budget before buying.</li>
+    </ul>
+  </div>
+
+  <h2>Free Interactive Compatibility &amp; Planning Tools</h2>
+  <ul>
+    <li><a href="https://scan3dguide.com/tools/scanner-finder/">3D Scanner Finder</a> — Match your target part size, surface finish, and workflow to the right optical technology.</li>
+    <li><a href="https://scan3dguide.com/tools/pc-compatibility-checker/">PC &amp; GPU Compatibility Checker</a> — Check whether your laptop RAM, NVIDIA GPU VRAM, and USB ports can run Revo Scan, Creality Scan, or EXStar before purchasing.</li>
+    <li><a href="https://scan3dguide.com/tools/scanning-cost-calculator/">3-Year Scanning Cost Calculator</a> — Estimate realistic annual spending on sublimating spray and reflective markers.</li>
+  </ul>
+
+  <h2>Key Reference Guides</h2>
+  <ul>
+    <li><a href="https://scan3dguide.com/posts/best-3d-scanner-under-1000/">Best 3D Scanners Under $1,000</a></li>
+    <li><a href="https://scan3dguide.com/posts/blue-laser-3d-scanner-guide/">Blue Laser 3D Scanner Guide</a></li>
+    <li><a href="https://scan3dguide.com/posts/best-3d-scanner-for-cars/">Best 3D Scanner for Cars &amp; Automotive Parts</a></li>
+    <li><a href="https://scan3dguide.com/posts/best-3d-scanner-for-cad-reverse-engineering/">3D Scanner for CAD &amp; Reverse Engineering</a></li>
+  </ul>
+
+  <footer>
+    <p>Open benchmark notes published for makers, automotive fabricators, and engineers. Full testing methodology and updates available at <a href="https://scan3dguide.com/">Scan3D Guide</a>.</p>
+  </footer>
+</body>
+</html>
